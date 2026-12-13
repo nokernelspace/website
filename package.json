@@ -9,7 +9,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc -p tsconfig.json && vite build",
-    "dev": "vite build && node dist/index.js",
+    "dev": "vite build --outDir dist/ --ssr src/server.tsx && node dist/index.js",
     "preview": "vite preview --configLoader native"
   },
   "dependencies": {
