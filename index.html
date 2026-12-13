@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script type="module" src="./index.tsx"></script>
+    <meta charset="UTF-8">
+    <title>Vite App</title>
+</head>
+
+<body>
+    <noscript>You need Javascript Enabled</noscript>
+
+    <div id="privacy_notification"></div>
+
+    <header class="rounded-lg" id="header">
+        <div class="pl-40 pr-40" id="header/container">
+            <span id="header/container/account">
+                <button class="w-25" id="login-button">
+                    Login
+                </button>
+                <button class="w-25" id="register-button">
+                   Register
+                </button>
+            </span>
+
+            <span id="header/container/home">
+                <button id="home-button">
+                    Home
+                </button>
+            </span>
+        </div>
+    </header>
+
+    <div id="root" class="inset-y-4">
+        <div class="flex flex-col h-100" id="filter_bar">
+            <!-- <h2 class="bg-white">Query</h2> -->
+            <h2 class="h-auto!">Product Types</h2>
+            <li class="flex flex-col h-100 align-start">
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/webservice" name="webservice" value="no">
+                    <span>Webservice</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/desktop" name="desktop" value="no">
+                    <span>Desktop Application</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                                <input type="checkbox" id="search/type/mobile" name="mobile" value="no">
+
+                    <span>Mobile Application</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/games" name="games" value="no">
+                    <span>Game</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/oss" name="oss" value="no">
+                    <span>Open Source Software</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/minecraft" name="minecraft" value="no">
+
+                    <span>Minecraft</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/audio" name="audio" value="no">
+
+                    <span>Audio</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/type/txt" name="txt" value="no">
+
+                    <span>Cybersecurity</span>
+                </label>
+
+            </li>
+
+            <h2 class="h-auto! mt-4">Price</h2>
+            <li class="flex flex-col h-100 align-start">
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/price/free" name="free" value="no">
+                    <span>🤑</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/price/low" name="low" value="no">
+                    <span>$</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/price/medium" name="medium" value="no">
+                    <span>$$</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/price/high" name="high" value="no">
+                    <span>$$$</span>
+                </label>
+
+                        </li>
+
+            <h2 class="h-auto! inset-y-4">Miscellaneous</h2>
+            <li class="flex flex-col h-100 align-start">
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                    <input type="checkbox" id="search/misc/cybersecurity" name="cybersecurity" value="no">
+                    <span>Cybersecurity</span>
+                </label>
+
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                    <input type="checkbox" id="search/misc/blog" name="blog" value="no">
+                    <span>Blog</span>
+                </label>
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/misc/life" name="life" value="no">
+                    <span>Life</span>
+                </label>
+
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/misc/subscription" name="subscription" value="no">
+                    <span>Subscription</span>
+                </label>
+
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/misc/perpetual" name="perpetual" value="no">
+                    <span>Services</span>
+                </label>
+
+
+                <label class="flex flex-row gap-2 cursor-pointer select-none">
+                <input type="checkbox" id="search/misc/services" name="services" value="no">
+                    <span>Services</span>
+                </label>
+            </li>
+        </div>
+
+        <div id="root/content">
+            <h2>Products</h2>
+        </div>
+    </div>
+
+    <div id="tail">
+        <div id="tail/newsletter">
+            <h2>Newletter</h2>
+        </div>
+        <div id="tail/blog">
+            <h1>Blog</h1>
+        </div>
+        <footer id="tail/footer">
+            <h3>Footer</h3>
+        </footer>
+    </div>
+</body>
+
+</html>

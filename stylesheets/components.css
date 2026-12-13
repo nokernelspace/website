@@ -1,0 +1,94 @@
+#login-button {
+  position: relative;
+  border: none;
+  color: #000;
+
+}
+#login-button:hover {
+  color: #000;
+
+  box-shadow:
+   -7px -7px 20px 0px #fff9,
+   -4px -4px 5px 0px #fff9,
+   7px 7px 20px 0px #0002,
+   4px 4px 5px 0px #0001;
+}
+#login-button:hover:after {
+}
+#login-button:active {
+  top: 1px;
+}
+
+#login-button:after {
+  height: 100%;
+  direction: rtl;
+  transition: all 0.3s ease;
+}
+
+.carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%; /* Shows 1 slide at a time; change to e.g. 40% for multiple */
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Hides scrollbar in Firefox */
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; /* Hides scrollbar in Chrome/Safari */
+}
+
+.slide {
+  scroll-snap-align: start;
+  scroll-snap-stop: always; /* Prevents skipping slides on fast swipes */
+  height: 300px;
+  display: grid;
+  place-items: center;
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+
+
+.carousel {
+  /* Base scroll-snap styles from above, plus: */
+  scroll-marker-group: after; /* Places pagination dots after the carousel */
+}
+
+/* Previous and Next buttons */
+.carousel::scroll-button(left) {
+  content: "⬅" / "Scroll Left";
+}
+
+.carousel::scroll-button(right) {
+  content: "⮕" / "Scroll Right";
+}
+
+/* Pagination dots container */
+.carousel::scroll-marker-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Individual pagination dot for each slide */
+.slide::scroll-marker {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+/* Active dot state */
+.slide::scroll-marker:target-current {
+  background: #333;
+}
+
+
+#filter_bar > * {
+  padding-left: 50px;
+  padding-right: 50px;
+}

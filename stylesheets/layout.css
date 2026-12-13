@@ -1,0 +1,10 @@
+#root {
+    display: grid;
+    grid-template-columns: 20vw 80vw;
+}
+
+#tail {
+    display: grid;
+    grid-template-rows: 13vh 25vh 35vh;
+}
+

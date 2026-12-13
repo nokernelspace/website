@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive CSS Scroll-Snap Carousel</title>
+  <style>
+    :root {
+      --slide-width: 75%;
+      --slide-gap: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      padding: 2rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+    }
+
+    /* Interactive Controls */
+    .controls {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    .control-group span {
+      color: #3b82f6;
+      font-weight: 700;
+    }
+
+    /* Carousel Core Styles */
+    .carousel-wrapper {
+      position: relative;
+    }
+
+    .carousel {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: var(--slide-width);
+      gap: var(--slide-gap);
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none; /* Firefox */
+      border-radius: 12px;
+    }
+
+    .slide:nth-child(3) {
+        scroll-initial-target: nearest;
+    }
+
+    .carousel::-webkit-scrollbar {
+      display: none; /* Chrome, Safari, Edge */
+    }
+
+    .slide {
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      height: 280px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 1.75rem;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .slide small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-top: 0.5rem;
+    }
+
+    .slide:nth-child(1) { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+    .slide:nth-child(2) { background: linear-gradient(135deg, #10b981, #047857); }
+    .slide:nth-child(3) { background: linear-gradient(135deg, #8b5cf6, #5b21b6); }
+    .slide:nth-child(4) { background: linear-gradient(135deg, #f59e0b, #b45309); }
+    .slide:nth-child(5) { background: linear-gradient(135deg, #ec4899, #be185d); }
+
+    /* Optional Navigation Buttons */
+    .nav-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 1rem;
+    }
+
+    button {
+      background: #1e293b;
+      color: #ffffff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Controls to test CSS variables live -->
+
+    <!-- CSS Scroll-Snap Carousel -->
+    <div class="carousel-wrapper">
+      <div class="carousel" id="carousel">
+        <div class="slide">Slide 1 <small>Swipe or scroll horizontally</small></div>
+        <div class="slide">Slide 2 <small>Snaps cleanly to start</small></div>
+        <div class="slide">Slide 3 <small>Pure CSS layout</small></div>
+        <div class="slide">Slide 4 <small>Adjust width above</small></div>
+        <div class="slide">Slide 5 <small>End of track</small></div>
+      </div>
+
+      <div class="nav-buttons">
+        <button id="prev-btn" type="button">← Previous</button>
+        <button id="next-btn" type="button">Next →</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

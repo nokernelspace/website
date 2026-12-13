@@ -1,0 +1,92 @@
+/* Tailwind is cool because it wraps singular css attributes as css classes */
+@import "tailwindcss";
+
+#header {
+    width: 100vw;
+    height: 50px;
+    background: red;
+}
+
+/* Inflate all elements to the height of the parent unless overriden */
+@layer base {
+
+    h1 {
+        all: initial;
+        display: block;
+        @apply text-3xl;
+    }
+
+    h2 {
+        all: initial;
+        display: block;
+        @apply text-2xl;
+    }
+}
+
+@layer header {
+    #header  * {
+        height: 100%;
+    }
+}
+
+/* #header > div */
+#header\/container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+}
+
+#header\/container\/account {
+}
+
+#header\/container\/home {
+}
+
+/*
+Replaced with <button>
+
+#header > div > div {
+    display: flex;
+    align-items: center;
+    background-color: white;
+
+    height: 100%;
+}*/
+
+button {
+    /*display: flex;*/
+    /*align-items: center;*/
+    background-color: white;
+}
+
+
+#root\/sidebar {
+    position: sticky;
+    height: 100vh;
+    background: blue;
+}
+
+
+#root\/content {
+    height: 100vh;
+    background: green;
+    padding: 20px;
+    display: inline-flex; /* Optional */
+    justify-content: space-around;
+    flex-direction: row;  /* Optional */
+    flex-wrap: wrap;
+    align-items: start;   /* Optional */
+}
+
+#tail\/newsletter {
+    background: yellow;
+}
+
+#tail\/blog {
+    background: orange;
+}
+
+#tail\/footer {
+    background: purple;
+}
