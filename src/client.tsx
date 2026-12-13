@@ -3,9 +3,9 @@ import React from "react";
 // implement SSR specifically for the blog posts
 import { hydrateRoot, createRoot } from 'react-dom/client';
 import { renderToString } from 'react-dom/server';
-import './stylesheets/core.css'
-import './stylesheets/layout.css'
-import './stylesheets/components.css'
+import '../stylesheets/core.css'
+import '../stylesheets/layout.css'
+import '../stylesheets/components.css'
 import { initializeApp } from 'firebase/app';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,7 +19,6 @@ const app = initializeApp(firebaseConfig);
 
 export function Content() {
 
-    if (import.meta.env.SSR) {
 
 
     const size = "w-[450px] h-[275px]";
@@ -61,7 +60,6 @@ export function Content() {
     );
 
 
-    }
 }
 
 export function Home() {

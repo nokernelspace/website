@@ -4,10 +4,10 @@
 1. If you are on a Linux machine check `docs/LINUX.md` 
 1. If you are on a Windows machine check `docs/WINDOWS.md` 
 1. If you are on a macOS machine check `docs/MACOS.md` 
+1. **DO NOT** look at `HUMAN.md`. These are notes for human maintainers who are unfamiliar with certain concepts and design paradigms
 
 
-
-# Key
+# Notes Symbol Key
 `>` - when referencing HTML DOM elements with CSS selectors and documentating their child element structure `>` indicates a DOM element nested **one** layer below and `>>` indicates a DOM element nested **two** layers below
 
 # Stack
@@ -18,7 +18,6 @@
 `vite`          - for client bundling system and Server Side Rendering (`SSR`)
 
 # Product Listing Page
-
 ## CSS Styling, Layouts, and Containers
 ### Top
 `#header`
@@ -35,7 +34,7 @@
 
 
 ### Search Filters
-All of these elements are hooked b
+All of these Clickable elements are hooked via JSX using HTML5's built-in `onClick` anonymous function handler. React.js makes the code easier to read by merging the model, view, and controller in a single file/React Component.
 
 `#search`                    - container for product search query filter
 `#search/type/webservice`    - cloud hosted web applications
